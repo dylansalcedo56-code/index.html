@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contáctanos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header reveal">
+    <div class="brand">
+      <div class="brand-mark">✉️</div>
+      <div class="brand-text">
+        <strong>Registro</strong>
+        <span>Sumate al proyecto</span>
+      </div>
+    </div>
+    <nav class="nav">
+      <button class="btn ghost" onclick="navegar('index.html')">Inicio</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section form-section reveal">
+      <h2>¡Registrate para participar!</h2>
+
+      <form id="formContacto" onsubmit="return validarFormulario()" class="form">
+        <div class="field">
+          <input type="text" id="nombre" name="nombre" required />
+          <label for="nombre">Nombre</label>
+        </div>
+
+        <div class="field">
+          <input type="email" id="correo" name="correo" required />
+          <label for="correo">Correo Electrónico</label>
+        </div>
+
+        <div class="field">
+          <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+          <label for="mensaje">Mensaje</label>
+        </div>
+
+        <button type="submit" class="btn primary lg">
+          Enviar
+          <i class="shine"></i>
+        </button>
+      </form>
+
+      <p id="mensajeExito" class="success"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Gracias por sumarte al cambio 💚</p>
+  </footer>
+
+  <script src="cabin.js"></script>
+</body>
+</html>

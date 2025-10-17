@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Soluciones</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header reveal">
+    <div class="brand">
+      <div class="brand-mark">♻️</div>
+      <div class="brand-text">
+        <strong>Soluciones</strong>
+        <span>Acciones concretas</span>
+      </div>
+    </div>
+    <nav class="nav">
+      <button class="btn ghost" onclick="navegar('index.html')">Inicio</button>
+      <button class="btn primary" onclick="navegar('informacion.html')">Información</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section grid-2">
+      <div class="card media reveal">
+        <img src="solucion.jpg" alt="Reciclaje" class="elevate" />
+      </div>
+
+      <div class="card text reveal">
+        <h2>Acciones que podés tomar</h2>
+        <ul class="checklist">
+          <li>Separá residuos en casa: orgánicos, reciclables y no reciclables.</li>
+          <li>Evitá plásticos de un solo uso.</li>
+          <li>Participá en jornadas de limpieza.</li>
+          <li>Educá a tu comunidad sobre el reciclaje.</li>
+        </ul>
+
+        <div class="accordion">
+          <button class="accordion-btn" aria-expanded="false" aria-controls="acc1" onclick="toggleAccordion(this)">
+            Ver más soluciones
+          </button>
+          <div id="acc1" class="accordion-panel">
+            <div id="solucionesExtra" class="extra-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="banner">
+        <div>
+          <h3>Pequeños hábitos, GRAN impacto</h3>
+          <p>Si cada familia reduce su basura semanal un 20%, el barrio cambia.</p>
+        </div>
+        <button class="btn primary" onclick="navegar('form.html')">Quiero participar</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Actuá local, pensá global 🌍</p>
+  </footer>
+
+  <script src="cabin.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Conciencia sobre la Basura</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#1f7a42" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header fijo con glass -->
+  <header class="site-header reveal">
+    <div class="brand">
+      <div class="brand-mark">♻️</div>
+      <div class="brand-text">
+        <strong>Basura Cero</strong>
+        <span>Proyecto Cabin</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="btn ghost" onclick="navegar('soluciones.html')">
+        <span>Soluciones</span>
+      </button>
+      <button class="btn ghost" onclick="navegar('informacion.html')">
+        <span>Información</span>
+      </button>
+      <button class="btn primary" onclick="navegar('form.html')">
+        <span>Participá</span>
+        <i class="shine" aria-hidden="true"></i>
+      </button>
+      <button class="hamburger" aria-label="Menú" id="menuBtn">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Menú móvil -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a onclick="navegar('soluciones.html')">Soluciones</a>
+    <a onclick="navegar('informacion.html')">Información</a>
+    <a class="highlight" onclick="navegar('form.html')">Participá</a>
+  </div>
+
+  <!-- HERO con slider y overlay -->
+  <section class="hero">
+    <div class="hero-slider" id="heroSlider" aria-label="Galería de impacto">
+      <div class="slide current" style="--bg:url('basuracabin9.jpg')"></div>
+      <div class="slide" style="--bg:url('basuracabin3.jpg')"></div>
+      <div class="slide" style="--bg:url('basuracabin2.jpg')"></div>
+
+      <div class="slider-controls">
+        <button class="ctrl prev" id="prevSlide" aria-label="Anterior">‹</button>
+        <button class="ctrl next" id="nextSlide" aria-label="Siguiente">›</button>
+      </div>
+      <div class="slider-dots" id="sliderDots" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-content reveal">
+      <h1>🌎 Basura Cero en Cabin</h1>
+      <p>Transformemos nuestro barrio con acciones reales. Educación, participación y soluciones simples.</p>
+      <div class="cta-row">
+        <button class="btn primary lg" onclick="navegar('form.html')">
+          Sumate al cambio
+          <i class="shine"></i>
+        </button>
+        <button class="btn white lg" onclick="scrollToId('que-es')">Conocer el problema</button>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Sección problema -->
+    <section id="que-es" class="section grid-2">
+      <div class="card media reveal">
+        <img src="basuracabin9.jpg" alt="Basura en Cabin 9" class="elevate" />
+      </div>
+      <div class="card text reveal">
+        <h2>¿Cuál es el problema?</h2>
+        <p>
+          Cada año se generan más de <strong>2 mil millones de toneladas</strong> de residuos sólidos en el mundo.
+          Una gran parte termina en el mar o en vertederos no controlados.
+        </p>
+
+        <div class="fact-box">
+          <button class="btn outline" id="btnDato" onclick="mostrarDato(); microShake(this)">
+            Ver un dato impactante
+          </button>
+          <p id="datoBasura" class="dato reveal-inline"></p>
+        </div>
+
+        <div class="chips">
+          <span class="chip">Contaminación</span>
+          <span class="chip">Salud</span>
+          <span class="chip">Animales</span>
+          <span class="chip">Quema</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tarjetas de navegación rápida -->
+    <section class="section reveal">
+      <h2 class="center">Explorá el proyecto</h2>
+      <div class="cards">
+        <article class="card hover-lift">
+          <div class="icon">🧠</div>
+          <h3>Información</h3>
+          <p>Aprendé el impacto real y datos clave para entender el problema.</p>
+          <button class="btn text" onclick="navegar('informacion.html')">Ver más →</button>
+        </article>
+
+        <article class="card hover-lift">
+          <div class="icon">♻️</div>
+          <h3>Soluciones</h3>
+          <p>Acciones concretas y fáciles para aplicar en casa y en la escuela.</p>
+          <button class="btn text" onclick="navegar('soluciones.html')">Ver más →</button>
+        </article>
+
+        <article class="card hover-lift">
+          <div class="icon">✉️</div>
+          <h3>Participá</h3>
+          <p>Dejanos tus datos y sumate a jornadas y propuestas del barrio.</p>
+          <button class="btn text" onclick="navegar('form.html')">Anotarme →</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Video modal trigger -->
+    <section class="section video-cta reveal">
+      <div class="card video-card">
+        <div class="video-left">
+          <h2>🔥 Mirá el video</h2>
+          <p>
+            Entendé por qué la <strong>quema de basura</strong> es una práctica peligrosa y qué alternativas
+            tenemos para evitarla.
+          </p>
+          <div class="cta-row">
+            <button class="btn primary" id="openVideo">Ver video</button>
+            <button class="btn ghost" onclick="window.open('https://colegiotesla.edu.ar/', '_blank')">
+              Ir a la Escuela
+            </button>
+          </div>
+        </div>
+        <img class="video-thumb elevate" src="basuracabin2.jpg" alt="Basura y humo" />
+      </div>
+    </section>
+
+    <!-- TikTok -->
+    <section class="section center reveal">
+      <p>Hacé clic en el logo para ver nuestro TikTok</p>
+      <img src="tik-tok.png" alt="TikTok" class="logo pulse" onclick="redirigir()" />
+      <img src="instagram2.jpg" alt="instagram" class="logo pulse" onclick="redirigir()" />
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Proyecto Educativo Basura en Cabin — Salcedo Dylan — Colegio Tesla — 2025</p>
+  </footer>
+
+  <!-- Modal de video -->
+  <dialog id="videoModal" class="video-modal">
+    <div class="video-wrap">
+      <button class="close" id="closeVideo" aria-label="Cerrar">✕</button>
+      <iframe
+        id="ytFrame"
+        src="https://www.youtube.com/embed/_pg26bY-mb0?rel=0&modestbranding=1"
+        title="Quema de basura"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </dialog>
+
+  <script src="cabin.js">
+    document.title = "Nuevo Título de la Página";
+  </script>
+</body>
+</html>

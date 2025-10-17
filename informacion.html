@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Información Detallada</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header reveal">
+    <div class="brand">
+      <div class="brand-mark">🧠</div>
+      <div class="brand-text">
+        <strong>Información</strong>
+        <span>Entender para actuar</span>
+      </div>
+    </div>
+    <nav class="nav">
+      <button class="btn ghost" onclick="navegar('index.html')">Inicio</button>
+      <button class="btn primary" onclick="navegar('soluciones.html')">Soluciones</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section grid-2">
+      <div class="card media reveal">
+        <img src="basuracabin3.jpg" alt="Bolsas de basura" class="elevate" />
+      </div>
+      <div class="card text reveal">
+        <h2>Impacto Ambiental</h2>
+        <p>
+          La basura contamina suelos, ríos y mares. Muchos animales confunden residuos con alimento y mueren.
+          Además, la descomposición de residuos libera gases de efecto invernadero.
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <span class="num" data-count="91">0</span><span class="unit">%</span>
+            <p>del plástico no se recicla</p>
+          </div>
+          <div class="stat">
+            <span class="num" data-count="100000">0</span>
+            <p>animales mueren cada año por desechos</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h3>Datos clave</h3>
+      <ul class="fancy-list">
+        <li>El 91% del plástico no se recicla.</li>
+        <li>La basura en los barrios afecta la salud y contamina napas.</li>
+        <li>La quema libera dioxinas y compuestos peligrosos.</li>
+      </ul>
+
+      <div class="banner soft">
+        <img src="basuracabin3.jpg" alt="Barrio contaminado" />
+        <div>
+          <h4>¿Qué podemos hacer?</h4>
+          <p>Con pequeñas acciones coordinadas podemos lograr un gran impacto.</p>
+          <button class="btn outline" onclick="navegar('soluciones.html')">Ir a Soluciones</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>La educación es el primer paso para el cambio.</p>
+  </footer>
+
+  <script src="cabin.js"></script>
+</body>
+</html>
